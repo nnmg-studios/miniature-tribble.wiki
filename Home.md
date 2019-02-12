@@ -7,7 +7,7 @@ Notes:
 ~The repo may look like a mess, but what you'll actually be working with is not that intimidating, it's pretty much Vanilla Java with a few extra classes.
 
 ~You may need to look these over before you start to code (after reading "First Things First"):
-https://github.com/libgdx/libgdx/wiki/A-simple-game (Work through this for a better understanding of the basics)
+https://github.com/libgdx/libgdx/wiki/A-simple-game (Work through this for a better understanding of the basics) </br>
 https://github.com/libgdx/libgdx/wiki/2D-Animation
 https://github.com/libgdx/libgdx/wiki/TextButton 
 
